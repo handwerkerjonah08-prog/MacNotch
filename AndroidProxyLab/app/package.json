@@ -1,0 +1,14 @@
+{
+  "name": "android-proxy-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Run 1-2 Android emulators on a Mac, each forced through its own rotating mobile proxy, with a web dashboard.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1 tests/"
+  },
+  "license": "MIT"
+}
